@@ -1,4 +1,9 @@
 # Helwan National University  
+
+<p><img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&labelColor=2b2b2b&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
+<img src="https://img.shields.io/badge/Networking-0b7285?style=flat-square&labelColor=2b2b2b" alt="Networking">
+<img src="https://img.shields.io/badge/VLAN%20%2F%20OSPF-4b5563?style=flat-square&labelColor=2b2b2b" alt="VLAN %2F OSPF"></p>
+
 ## Computer Networks Project (COM204)  
 ### Scalable & Secure Campus Network Design
 
